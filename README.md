@@ -2,7 +2,7 @@
 
 I'm a senior CS student at *Louisiana Tech University* focusing on *Software Development*
 
-<h3> About me </h3>
+<h3> About Me </h3>
 <ul>
   <li>⌨️ I enjoy homelabbing and building software</li>
   <li>⚡ I’m always expanding my skillset</li>
