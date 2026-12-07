@@ -13,4 +13,4 @@ I'm a senior CS student at *Louisiana Tech University* focusing on *Software Dev
 Python · SQL · TypeScript · Java · Dart · C
 
 <h3> Reach Me </h3>
-📫 <a href="mailto:contact@cameronstorer.com">Email<a> · 💻 <a href="https://cameronstorer.com">CameronStorer.com</a> · 📰 <a href="https://linkedin.com/in/cameron-storer0">LinkedIn</a>
+📫 <a href="mailto:contact@cameronstorer.com">Email<a> · 💻 <a href="https://cameronstorer.com">CameronStorer.com</a> · 📰 <a href="https://linkedin.com/in/cameronstorer">LinkedIn</a>
