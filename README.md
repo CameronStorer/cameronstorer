@@ -9,7 +9,7 @@ I'm a senior CS student at *Louisiana Tech University* focusing on *Software Dev
   <li>⚙️ Find my latest projects in my <a href="https://wiredby.cam"> tech blog </a></li>
 </ul>
 
-<h3> Familiar Languages </h3>
+<h3> Used Languages </h3>
 Python · SQL · TypeScript · Java · Dart · C# · C
 
 <h3> Reach Me </h3>
