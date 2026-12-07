@@ -9,10 +9,6 @@ I'm a senior CS student at *Louisiana Tech University* focusing on *Software Dev
   <li>⚙️ Find my latest projects in my <a href="https://wiredby.cam"> tech blog </a></li>
 </ul>
 
-<h3> Notable Projects </h3>
-
-Catalyst · Satsuma Player · MKDSrust · Zono
-
 <h3> Used Languages </h3>
 Python · SQL · TypeScript · Java · Dart · C# · C
 
