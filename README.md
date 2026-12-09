@@ -9,8 +9,8 @@ I'm a senior CS student at *Louisiana Tech University* focusing on *Software Dev
   <li>⚙️ Find my latest projects in my <a href="https://wiredby.cam"> tech blog </a></li>
 </ul>
 
-<h3> Used Languages </h3>
-Python · SQL · TypeScript · Java · C
+<h3> Skills </h3>
+Python · SQL · TypeScript · Linux · Java · C
 
 <h3> Reach Me </h3>
 📫 <a href="mailto:contact@cameronstorer.com">Email<a> · 💻 <a href="https://cameronstorer.com">CameronStorer.com</a> · 📰 <a href="https://linkedin.com/in/cameronstorer">LinkedIn</a>
